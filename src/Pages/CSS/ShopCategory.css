@@ -1,0 +1,129 @@
+/* Banner Styles */
+.shopcategory-banner {
+  display: block;
+  margin: 30px auto;
+  width: 80%;
+}
+
+/* Sorting Section */
+.shopcategory-indexSort {
+  display: flex;
+  margin: 0px 170px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.shopcategory-sort {
+  padding: 10px 20px;
+  border-radius: 40px;
+  border: 1px solid #888;
+}
+
+.shopcategory-sort select {
+  margin-left: 10px;
+  padding: 5px;
+  font-size: 16px;
+  border: none;
+}
+
+.shopcategory-indexSort p span {
+  font-weight: 600;
+}
+
+/* Product Display */
+.shopcategory-products {
+  width: 90%;
+  max-width: 1360px;
+  margin: 20px auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+}
+
+/* Load More Button */
+.shopcategory-loadmore {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 100px auto;
+  width: 160px;
+  height: 60px;
+  border-radius: 75px;
+  background: #07ff00;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.shopcategory-loadmore:hover {
+  background-color: #d0d0d0;
+}
+
+/* Media Queries for Responsiveness */
+
+/* 1280px and below */
+@media (max-width: 1280px) {
+  .shopcategory-banner {
+    margin: 20px auto;
+    width: 90%;
+  }
+
+  .shopcategory-indexSort {
+    width: 90%;
+    margin: auto;
+  }
+
+  .shopcategory-sort {
+    padding: 2px 6px;
+    /* Less padding */
+    font-size: 10px;
+    /* Smaller text */
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .shopcategory-sort select {
+    padding: 2px 4px;
+    /* Smaller dropdown padding */
+    font-size: 10px;
+    height: 24px;
+  }
+
+  .shopcategory-sort label {
+    font-size: 10px;
+  }
+
+
+  .shopcategory-indexSort p {
+    font-size: 12px;
+  }
+}
+
+/* 800px and below */
+@media (max-width: 800px) {
+  .shopcategory-banner {
+    width: 95%;
+  }
+
+  .shopcategory-loadmore {
+    margin: 60px auto;
+    width: 150px;
+    height: 40px;
+    font-size: 13px;
+  }
+}
+
+/* 768px and below (for individual item images) */
+@media (max-width: 768px) {
+  .item img {
+    width: 100%;
+    height: auto;
+  }
+
+  .item {
+    font-size: 14px;
+  }
+}

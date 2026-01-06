@@ -1,0 +1,301 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 3px -2px black;
+  padding: 15px 70px;
+  position: relative;
+}
+
+/* Group left (Back + Logo) */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.back-button {
+  cursor: pointer;
+  margin-right: 10px;
+  font-size: 24px;
+}
+
+.back-button-placeholder {
+  width: 24px;
+  height: 24px;
+}
+
+/* Logo */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo img {
+  width: 45px;
+}
+
+.nav-logo p {
+  color: #07FF00; /* Official color */
+  font-size: 28px;
+  font-weight: 600;
+  text-shadow: 0.5px black;
+}
+
+/* Nav Menu */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 25px;
+  color: #626262;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-menu li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.nav-menu hr {
+  border: none;
+  width: 80%;
+  height: 3px;
+  border-radius: 10px;
+  background: #FF4141;
+}
+
+/* Active state for Nav Menu items (Underline is green when active) */
+.nav-menu li.active hr {
+  background: #07FF00;
+  border: 1px solid #000;
+}
+
+/* Hover effect for menu items */
+.nav-menu li:hover {
+  color: #07FF00;
+}
+
+.nav-menu li:hover hr {
+  background: #07FF00;
+}
+
+/* Dropdown for small screens */
+.nav-dropdown {
+  display: none;
+  width: 30px;
+  cursor: pointer;
+}
+
+/* Search */
+.nav-search {
+  display: flex;
+  align-items: center;
+  margin: 0 20px;
+}
+
+.nav-search input {
+  padding: 6px 7px;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+
+.nav-search button {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-left: none;
+  background-color: #07FF00;
+  border: 1px solid #000;
+  color: rgb(255, 0, 0);
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-search button:hover {
+  background-color: #05cc00;
+  border: 1px solid #000;
+  transform: translateY(-2px);
+}
+
+/* Login and Cart */
+.nav-login-cart {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  position: relative;
+}
+
+/* Cart badge */
+.cart-container {
+  position: relative;
+}
+
+.nav-cart-count {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: red;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  position: absolute;
+  top: -8px;
+  right: -8px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 15px 40px;
+  }
+}
+
+@media (max-width: 750px) {
+  .nav-menu {
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+  }
+
+  .nav-menu-visible {
+    max-height: 400px;
+    padding: 10px 0;
+  }
+
+  .nav-dropdown {
+    display: block;
+    transition: transform 0.3s ease;
+  }
+
+  .nav-dropdown.open {
+    transform: rotate(180deg);
+  }
+}
+
+
+@media (max-width: 500px) {
+  .navbar {
+    padding: 10px 10px;
+    flex-wrap: wrap;
+  }
+
+  .nav-logo img {
+    width: 30px;
+  }
+
+  .nav-logo p {
+    font-size: 20px;
+  }
+
+  .nav-search {
+    flex: 1;
+    margin: 10px 0;
+    justify-content: flex-start;
+  }
+
+  .nav-search input {
+    font-size: 14px;
+  }
+
+  .nav-search button {
+    font-size: 14px;
+  }
+
+  .nav-login-cart {
+    gap: 10px;
+    transform: scale(0.95);
+  }
+}
+@media (max-width: 500px) and (orientation: portrait) {
+  .nav-logo p {
+    display: none; /* Hide brand name */
+  }
+
+  .nav-search input {
+    width: 100px; /* Shrink input field */
+  }
+
+  .nav-search button {
+    padding: 6px 8px;
+    font-size: 13px;
+  }
+
+  .nav-search {
+    margin: 0 10px;
+  }
+
+  .nav-login-cart {
+    gap: 10px;
+  }
+
+  .navbar {
+    padding: 10px;
+    gap: 8px;
+  }
+}
+@media (max-width: 500px) and (orientation: portrait) {
+  .navbar {
+    padding: 8px 10px;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .nav-logo p {
+    display: none; /* Hide brand name */
+  }
+
+  .nav-logo img {
+    width: 32px;
+  }
+
+  .nav-dropdown {
+    order: 2;
+  }
+
+  .nav-search {
+    flex-grow: 1;
+    display: flex;
+    margin: 0 6px;
+  }
+
+  .nav-search input {
+    width: 100%;
+    font-size: 14px;
+    padding: 5px 6px;
+  }
+
+  .nav-search button {
+    padding: 5px 8px;
+    font-size: 13px;
+  }
+
+  .nav-login-cart {
+    gap: 12px;
+    transform: scale(0.95);
+    order: 3;
+  }
+}

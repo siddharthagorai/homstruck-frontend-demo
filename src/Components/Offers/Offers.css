@@ -1,0 +1,135 @@
+.offers {
+    margin: 100px auto;
+    width: 65%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 8%;
+    margin-bottom: 150px;
+    background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+    border-radius: 20px; /* Softens the edges of the banner */
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow for better depth */
+  }
+  
+  .offers-left {
+    flex: 1;
+    padding-right: 20px; /* Space between text and image */
+  }
+  
+  .offers-left h1 {
+    color: #171717;
+    font-size: 60px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  
+  .offers-left p {
+    color: #171717;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 10px;
+  }
+  
+  .offers-left button {
+    width: 230px;
+    height: 60px;
+    border-radius: 35px;
+    background: #07FF00; /* Brand color */
+    border: 1px solid #000;
+    color: rgb(255, 0, 0);
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .offers-left button:hover {
+    background-color: #00be19;
+    border: 1px solid #000; /* Slightly darker shade on hover */
+  }
+  
+  .offers-right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  .offers-right img {
+    width: 320px;
+    padding-top: 20px;
+    border-radius: 0; /* Removed the border-radius */
+    box-shadow: none; /* Removed the box-shadow */
+  }
+  
+  /* ----- media query for different screen sizes ----- */
+  
+  @media (max-width: 1280px) {
+    .offers-right img {
+      width: 300px;
+    }
+  
+    .offers-left h1 {
+      font-size: 45px;
+    }
+  
+    .offers-left p {
+      font-size: 14px;
+    }
+  
+    .offers-left button {
+      width: 200px;
+      height: 50px;
+      font-size: 18px;
+      margin-top: 25px;
+    }
+  }
+  
+  @media (max-width: 1024px) {
+    .offers-right img {
+      width: 250px;
+    }
+  
+    .offers-left h1 {
+      font-size: 40px;
+    }
+  
+    .offers-left p {
+      font-size: 13px;
+    }
+  
+    .offers-left button {
+      width: 180px;
+      height: 45px;
+      font-size: 16px;
+      margin-top: 20px;
+    }
+  }
+  
+  @media (max-width: 800px) {
+    .offers-right {
+      display: none;
+    }
+  
+    .offers {
+      padding: 50px 5%;
+      width: 90%;
+    }
+  
+    .offers-left h1 {
+      font-size: 30px;
+    }
+  
+    .offers-left p {
+      font-size: 12px;
+    }
+  
+    .offers-left button {
+      width: 150px;
+      height: 40px;
+      font-size: 14px;
+      margin-top: 15px;
+    }
+  }
+  

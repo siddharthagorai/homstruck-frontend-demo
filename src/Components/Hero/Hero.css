@@ -1,0 +1,185 @@
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center everything on desktop */
+  padding: 0 5%;
+  gap: 30px;
+  flex-wrap: nowrap;
+  overflow: hidden;
+}
+
+.hero-left {
+  flex: 1;
+  line-height: 1.1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-left h2 {
+  color: #090909;
+  font-size: 18px;
+  margin: 0;
+}
+
+.hero-left p {
+  color: #171717;
+  font-size: 80px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.hero-hand-icon {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 10px 0;
+}
+
+.hero-hand-icon img {
+  width: 70px;
+}
+
+.hero-latest-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 250px;
+  height: 60px;
+  border-radius: 75px;
+  background: #ff4141;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  margin-top: 20px;
+}
+
+.hero-latest-btn img {
+  width: 18px;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-right img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Small tablets and mobiles landscape */
+@media (max-width: 900px) {
+  .hero-left p {
+    font-size: 48px;
+  }
+
+  .hero-right img {
+    max-width: 300px;
+  }
+
+  .hero-latest-btn {
+    width: 200px;
+    height: 52px;
+    font-size: 15px;
+  }
+}
+
+/* Mobile Portrait Fix */
+@media (max-width: 700px) {
+  .hero {
+    flex-direction: row;
+    align-items: center;
+    padding: 0 5%;
+    height: auto;
+    min-height: unset;
+    gap: 15px;
+    justify-content: space-between;
+  }
+
+  .hero-left {
+    flex: 1;
+    padding: 20px 0;
+  }
+
+  .hero-left h2 {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+
+  .hero-left p {
+    font-size: 34px;
+    margin: 0;
+  }
+
+  .hero-hand-icon img {
+    width: 40px;
+  }
+
+  .hero-latest-btn {
+    width: 160px;
+    height: 46px;
+    font-size: 13px;
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  .hero-latest-btn img {
+    width: 14px;
+  }
+
+  .hero-right img {
+    max-width: 160px;
+    height: auto;
+  }
+}
+
+/* Final Tablet Fix (iPad etc.) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .hero {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 5%;
+    min-height: unset;
+    gap: 20px;
+  }
+
+  .hero-left {
+    flex: 1;
+    padding: 0;
+  }
+
+  .hero-left p {
+    font-size: 54px;
+  }
+
+  .hero-left h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .hero-hand-icon img {
+    width: 50px;
+  }
+
+  .hero-latest-btn {
+    width: 200px;
+    height: 52px;
+    font-size: 14px;
+  }
+
+  .hero-right img {
+    max-width: 260px;
+  }
+}

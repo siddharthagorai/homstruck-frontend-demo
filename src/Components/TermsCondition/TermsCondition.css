@@ -1,0 +1,93 @@
+/* Global styling for the Terms page */
+.terms-container {
+    min-height: 100vh;
+    background: #f0f8ff; /* Light, soft background for readability */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 20px;
+  }
+  
+  .terms-card {
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 40px;
+    max-width: 900px;
+    width: 100%;
+    animation: fadeIn 0.8s ease;
+  }
+  
+  /* Fade-in animation */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  .terms-title {
+    font-size: 3rem;
+    color: #000000; /* Brand color */
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: bold;
+  }
+  
+  .terms-content p {
+    font-size: 1.2rem;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+  
+  .terms-content h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #07FF00; /* Brand color */
+    padding-bottom: 10px;
+  }
+  
+  /* Device responsiveness */
+  @media (max-width: 1200px) {
+    .terms-card {
+      padding: 35px;
+    }
+  
+    .terms-title {
+      font-size: 2.6rem;
+    }
+  
+    .terms-content p, .terms-content h2 {
+      font-size: 1.1rem;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .terms-card {
+      padding: 30px;
+    }
+  
+    .terms-title {
+      font-size: 2.2rem;
+    }
+  
+    .terms-content p, .terms-content h2 {
+      font-size: 1rem;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .terms-card {
+      padding: 25px;
+    }
+  
+    .terms-title {
+      font-size: 1.8rem;
+    }
+  
+    .terms-content p, .terms-content h2 {
+      font-size: 0.9rem;
+    }
+  }
+  

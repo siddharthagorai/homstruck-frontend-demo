@@ -1,0 +1,60 @@
+.breadcrum {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    color: #000000;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 20px 10%;
+    text-transform: capitalize; /* Ensures consistent text formatting */
+  }
+  
+  /* Styling for individual links */
+  .breadcrum .home-link, 
+  .breadcrum .shop-link, 
+  .breadcrum .category-link, 
+  .breadcrum .product-link {
+    color: #ff0000; /* Using the brand color */
+    font-weight: 600; /* Makes the links stand out */
+    cursor: pointer; /* Indicate these are interactive */
+    transition: color 0.3s ease;
+  }
+  
+  /* Arrow icon styling */
+  .arrow-icon {
+    width: 16px;
+    height: 16px;
+    margin: 0 5px;
+  }
+  
+  /* Hover effect for the links */
+  .breadcrum .home-link:hover, 
+  .breadcrum .shop-link:hover, 
+  .breadcrum .category-link:hover, 
+  .breadcrum .product-link:hover {
+    color: #005f00; /* Darker shade of brand color for hover */
+  }
+  
+  /* Responsiveness */
+  @media (max-width: 1024px) {
+    .breadcrum {
+      margin: 30px 8%;
+    }
+  }
+  
+  @media (max-width: 800px) {
+    .breadcrum {
+      margin: 20px 5%;
+    }
+  
+    .breadcrum {
+      font-size: 12px; /* Smaller text on mobile */
+    }
+  
+    .arrow-icon {
+      width: 12px;
+      height: 12px; /* Smaller arrows on mobile */
+    }
+  }
+  
